@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="sources/server/src/main/resources/img/driss-256.png" width="96" alt="The DRISS icon">
+</p>
+
 # DRISS
 
 *Droid Remote Input Simulator System*
