@@ -1,0 +1,15 @@
+<resources>
+
+    <!-- Android 12 and later draw their own starting screen, the icon on a colour: a plain
+         neutral colour instead, without the icon, as before Android 12 (values/themes.xml). -->
+    <style name="Theme.DRISS.Control">
+        <item name="android:windowBackground">@color/launchBackground</item>
+        <item name="colorPrimary">@color/launchBackground</item>
+        <item name="colorPrimaryDark">@color/launchBackground</item>
+        <item name="android:statusBarColor">@color/launchBackground</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">@color/launchBackground</item>
+        <item name="android:windowSplashScreenBackground">@color/launchBackground</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

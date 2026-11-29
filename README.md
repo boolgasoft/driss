@@ -1,0 +1,127 @@
+# DRISS
+
+*Droid Remote Input Simulator System*
+
+[![Build](https://github.com/boolgasoft/driss/actions/workflows/build.yml/badge.svg)](https://github.com/boolgasoft/driss/actions/workflows/build.yml)
+
+Your Android phone as the keyboard and mouse of your computer, over Wi-Fi. A real desktop
+keyboard (Ctrl, Alt, the F keys, the arrows, Esc) and a touchpad, in the scripts of the world.
+
+**Cross-platform**: the server runs on any PC or Mac (Windows, Linux, macOS), a Raspberry Pi
+included. Made for computers without a keyboard (a Kodi media center, an HTPC, a Raspberry Pi
+under the TV) and for those who type in two scripts on the same computer.
+
+<p align="center">
+  <img src="docs/images/app-korean.png" width="270" alt="The app in the Graphite theme, with the Korean keyboard">
+  &nbsp;
+  <img src="docs/images/app-arabic.png" width="270" alt="The app in the Full Moon theme, with the Arabic keyboard">
+</p>
+
+First public release; in daily use since 2024. Maintained on spare time: issues and pull requests are read, but answers may take a while.
+
+## How it works
+
+DRISS has two parts: the **app** on the phone, and a small **server** on the computer (Java 17
+or later). Together, they do what a Bluetooth keyboard cannot:
+
+- **Characters, not key positions.** A Bluetooth keyboard sends key positions, which the
+  computer reads with its own layout: a Korean phone would type nonsense on a French PC. The
+  DRISS server types the *characters* you type on the phone, whatever the computer's layout.
+- **The phone follows the computer.** The server reads the computer's input language and tells
+  the phone, which offers the matching keyboard.
+- **Over Wi-Fi, without pairing.** One phone for all your computers, from anywhere in the room.
+
+## Features
+
+- **A desktop keyboard**: modifiers, F keys, arrows, Esc, combinations such as Ctrl + Alt + T.
+- **103 keyboard layouts in 72 languages** (see below).
+- **It follows the computer**: when the computer switches its input language, the phone switches
+  its keyboard too; from the phone, you can switch the computer's input method (Korean: hangul or
+  Latin).
+- **A touchpad**: move, click, drag, scroll; the mouse buttons can be locked down.
+- **Cross-platform**: a Java server for Windows, Linux and macOS (PC, Mac, Raspberry Pi), an
+  Android app on the phone.
+
+## Languages and scripts
+
+**103 keyboard layouts in 72 languages**: the Latin, Cyrillic, Greek, Armenian and Georgian
+scripts; the **right-to-left** scripts (Arabic, Persian, Urdu, Kurdish, Hebrew); the **scripts of
+India** (Devanagari, Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam); Thai, Lao, Khmer,
+and Korean (hangul).
+
+- DRISS sends **Unicode characters**, not keys: the computer types each one with its own
+  layout. A French phone drives a Russian PC.
+- It follows the computer's **input language**, and the **Korean input method** (hangul or
+  Latin).
+- **Accents and diacritics** in a long press on each key.
+- The app and the server speak **English, French and Arabic**, the Arabic interface right to
+  left.
+
+<details>
+<summary>The 72 languages</summary>
+
+Afrikaans, Albanian, Arabic, Armenian, Azerbaijani, Basque, Belarusian, Bengali, Bulgarian,
+Catalan, Central Kurdish (Sorani), Church Slavonic, Croatian, Czech, Danish, Dutch, English,
+Esperanto, Estonian, Finnish, French, Galician, Georgian, German, Greek, Gujarati, Hawaiian,
+Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Kannada, Kazakh, Khmer, Korean,
+Kyrgyz, Lao, Latvian, Lithuanian, Macedonian, Malay, Malayalam, Marathi, Mongolian, Nepali,
+Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Sakha (Yakut), Serbian,
+Slovak, Slovenian, Spanish, Swahili, Swedish, Tagalog, Tajik, Talysh, Tamil, Telugu, Thai,
+Turkish, Ukrainian, Urdu, Uzbek, Vietnamese, Zulu.
+
+Some have several layouts: French (AZERTY, BÉPO, Ergo-L, Canadian and Swiss QWERTY/QWERTZ),
+English (US, UK, India, and Shavian), Bengali, Hindi, Nepali, Serbian, Turkish…
+</details>
+
+## Getting started
+
+Download the server and the app **from the same release**, on the
+[Releases](https://github.com/boolgasoft/driss/releases) page, then:
+
+1. install the server on the computer: [Windows](docs/install-windows.md) ·
+   [Linux](docs/install-linux.md) · [macOS](docs/install-macos.md);
+2. install the app on the phone and add the computer: [The app](docs/app.md);
+3. change the default password: [Security](docs/security.md).
+
+The whole documentation: [`docs/`](docs/README.md).
+
+## Security
+
+The default password is `azerty`: **change it**. The connection is not encrypted: use DRISS on a
+network you trust. See [Security](docs/security.md).
+
+## Tested on
+
+| System | Versions |
+|---|---|
+| Windows | 10, 11 |
+| Linux | Debian 12 (GNOME, X11 and Wayland; LXDE); Raspberry Pi OS (LXDE, X11) |
+| macOS | 14 |
+| Android | 9, 10, 17 (emulator); the app runs on 7.0 and later |
+
+## Limitations
+
+- On Linux, the computer's layout is followed under X11 and GNOME only; the Korean input method
+  through IBus only.
+- Windows keeps its secure desktop (UAC, lock screen), Ctrl + Alt + Del and ⊞ + L for itself,
+  and windows running as administrator unless the server does too.
+- Some desktops keep a few combinations for themselves.
+- Through a remote desktop or a virtual machine window, run the server on the other machine.
+- DRISS types through its server, which starts with the session: it cannot type in the BIOS, nor
+  on the login screen.
+
+Details and workarounds: [Troubleshooting](docs/troubleshooting.md).
+
+## Building
+
+One Gradle build for everything; see [`BUILD.md`](BUILD.md).
+
+## Funcboard
+
+The keyboard of the app is a library of its own, which knows nothing of DRISS: a desktop keyboard
+to put in your own Android application. See
+[github.com/boolgasoft/funcboard](https://github.com/boolgasoft/funcboard).
+
+## License
+
+[Apache License 2.0](LICENSE). See [`NOTICE`](NOTICE) for the work DRISS builds on.

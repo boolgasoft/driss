@@ -1,0 +1,153 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:focusableInTouchMode="false"
+	tools:ignore="MissingDefaultResource">
+
+	<LinearLayout
+		android:id="@+id/linearLayout"
+		android:layout_width="0dp"
+		android:layout_height="0dp"
+		android:layout_marginBottom="@dimen/driss_gap"
+		android:orientation="vertical"
+		app:layout_constraintBottom_toTopOf="@+id/drissKeyboard"
+		app:layout_constraintEnd_toEndOf="parent"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintTop_toTopOf="parent">
+
+		<LinearLayout
+			android:id="@+id/clickLayout"
+			android:layout_width="fill_parent"
+			android:layout_height="50dp"
+			android:layout_margin="@dimen/driss_half_gap"
+			android:layoutDirection="ltr"
+			android:orientation="horizontal">
+			<!-- Left to right in every language: the left button is the mouse's left
+				button. -->
+
+			<boolgasoft.driss.ui.view.LockableButton
+				android:id="@+id/leftMouseButton"
+				style="@style/MouseButtonLeft"
+				android:layout_width="0dp"
+				android:layout_height="fill_parent"
+				android:layout_weight="2" />
+
+			<boolgasoft.driss.ui.view.LockableButton
+				android:id="@+id/middleMouseButton"
+				style="@style/MouseButtonMiddle"
+				android:layout_width="0dp"
+				android:layout_height="fill_parent"
+				android:layout_weight="1" />
+
+			<boolgasoft.driss.ui.view.LockableButton
+				android:id="@+id/rightMouseButton"
+				style="@style/MouseButtonRight"
+				android:layout_width="0dp"
+				android:layout_height="fill_parent"
+				android:layout_weight="2" />
+
+		</LinearLayout>
+
+		<boolgasoft.driss.ui.view.TouchpadArea
+			android:id="@+id/touchpadArea"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:layout_marginStart="@dimen/driss_gap"
+			android:layout_marginEnd="@dimen/driss_gap"
+			android:layout_marginBottom="0dp"
+			android:layoutDirection="ltr"
+			android:background="@drawable/touchpad_background" />
+
+		<!-- Shown only when the PC can hardly type the chosen layout: takes its room from
+			the touchpad, not from the keyboard. OK then the close cross, on purpose: a banner, not
+			a dialog (ButtonOrder). -->
+		<LinearLayout
+			android:id="@+id/layoutBanner"
+			tools:ignore="ButtonOrder"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginStart="@dimen/driss_gap"
+			android:layout_marginEnd="@dimen/driss_gap"
+			android:layout_marginTop="@dimen/driss_gap"
+			android:background="?attr/drissBanner"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:padding="6dp"
+			android:visibility="gone">
+
+			<TextView
+				android:id="@+id/layoutBannerText"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:textColor="?attr/drissBannerContent" />
+
+			<Button
+				android:id="@+id/layoutBannerSwitch"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:minHeight="0dp"
+				android:text="@string/text_ok" />
+
+			<Button
+				android:id="@+id/layoutBannerClose"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:minWidth="0dp"
+				android:minHeight="0dp"
+				android:contentDescription="@string/text_close"
+				android:text="@string/text_close_symbol" />
+		</LinearLayout>
+
+		<!-- Android 17 and later, local network access refused: no connection without it, so
+			no close button. -->
+		<LinearLayout
+			android:id="@+id/networkBanner"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginStart="@dimen/driss_gap"
+			android:layout_marginEnd="@dimen/driss_gap"
+			android:layout_marginTop="@dimen/driss_gap"
+			android:background="?attr/drissBanner"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:padding="6dp"
+			android:visibility="gone">
+
+			<TextView
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:text="@string/text_local_network_needed"
+				android:textColor="?attr/drissBannerContent" />
+
+			<Button
+				android:id="@+id/networkBannerAllow"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:minHeight="0dp"
+				android:text="@string/text_allow" />
+		</LinearLayout>
+
+	</LinearLayout>
+
+	<!-- The keyboard is the touchpad's lower bound. Its keys reach its edges: the side margins
+		line them up with the touchpad (driss_gap). The gap above it is the touchpad's bottom margin:
+		the keyboard has no top constraint, so a top margin here would be ignored. -->
+	<androidx.compose.ui.platform.ComposeView
+		android:id="@+id/drissKeyboard"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="@dimen/driss_gap"
+		android:layout_marginEnd="@dimen/driss_gap"
+		android:layout_marginBottom="@dimen/driss_gap"
+		android:layoutDirection="ltr"
+		android:background="?attr/drissKeyboardBackground"
+		app:layout_constraintBottom_toBottomOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

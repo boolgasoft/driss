@@ -1,0 +1,17 @@
+DRISS
+Copyright 2026 Elmer Bauerman
+
+This product includes keyboard layout data derived from Simple Keyboard
+(https://github.com/rkkr/simple-keyboard), itself derived from the Android Open
+Source Project's LatinIME, licensed under the Apache License 2.0.
+  Copyright (C) 2005-2014 The Android Open Source Project
+  Copyright (C) 2018-2025 Saadat Mateen, Emmanuel, dioraman, Luis, wittmane,
+  HanefiAcar, Md Rasel Hossain, Md. Rifat Hasan Jihan, soshial, Raimondas Rimkus,
+  Shunnuo, GoodOldAbe, Camille019
+The layouts were converted to the Funcboard format and modified.
+
+This product includes icons from Material Symbols (Google), licensed under the
+Apache License 2.0.
+
+The keyboard, its layouts and its icons come from Funcboard
+(https://github.com/boolgasoft/funcboard), licensed under the Apache License 2.0.

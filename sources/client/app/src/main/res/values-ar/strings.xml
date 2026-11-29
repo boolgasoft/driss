@@ -1,0 +1,90 @@
+<resources>
+    <!-- Machine-made translation, to be reviewed by a native speaker. -->
+    <string name="txt_mouse_wheel_area">منطقة عجلة الفأرة</string>
+    <string name="text_settings">الإعدادات</string>
+    <string name="text_remote_computers">الحواسيب البعيدة</string>
+    <string name="text_pointer_and_wheel">المؤشر والعجلة</string>
+    <string name="text_pointer_speed">سرعة المؤشر</string>
+    <string name="text_pointer_speed_summary">كلما زادت كان أسرع</string>
+    <string name="text_wheel_area_width">عرض العجلة</string>
+    <string name="text_wheel_step">مسافة درجة العجلة</string>
+    <string name="text_wheel_step_summary">بالبكسل: المسافة التي يقطعها الإصبع لدرجة واحدة</string>
+    <string name="text_wheel_acceleration">تسارع العجلة</string>
+    <string name="text_dblclick_delay">مهلة النقر المزدوج</string>
+    <string name="text_long_press_delay">مهلة الضغط المطوّل</string>
+    <string name="text_click_tolerance">هامش النقر</string>
+    <string name="text_click_tolerance_summary">بالبكسل: إذا تحرّك الإصبع أقل من ذلك أثناء الضغط، يُحتسب نقرًا رغم ذلك</string>
+    <string name="text_options">خيارات</string>
+    <string name="text_keyboard_vibration">اهتزاز لوحة المفاتيح</string>
+    <string name="text_touchpad_vibration">اهتزاز لوحة اللمس</string>
+    <string name="text_debug">التصحيح</string>
+    <string name="text_show_when_locked">على شاشة القفل</string>
+    <string name="text_show_when_locked_summary">إذا كان DRISS مفتوحًا عند قفل الشاشة، يعود عند التنبيه دون فتح القفل. يستطيع عندها أي شخص يحمل هذا الجهاز التحكم في الحاسوب البعيد.</string>
+    <string name="text_connection_established">تم الاتصال</string>
+    <string name="text_connection_closed">أُغلق الاتصال</string>
+    <string name="text_connection_refused">رُفض الاتصال</string>
+    <string name="text_wrong_password">كلمة المرور غير صحيحة</string>
+    <string name="text_connected_server">متصل\nالخادم %1$s (%2$s)</string>
+    <string name="text_server_too_old">الخادم قديم جدًا\nالخادم %1$s: البروتوكولات من %2$s إلى %3$s\nهذا التطبيق %4$s: البروتوكولات من %5$s إلى %6$s\nحدّث الخادم على الحاسوب البعيد</string>
+    <string name="text_app_too_old">هذا التطبيق قديم جدًا\nالخادم %1$s: البروتوكولات من %2$s إلى %3$s\nهذا التطبيق %4$s: البروتوكولات من %5$s إلى %6$s\nحدّث التطبيق</string>
+    <string name="text_about">حول</string>
+    <string name="text_version">الإصدار</string>
+    <string name="text_version_summary">%1$s (البروتوكول %2$s، متوافق من %3$s إلى %4$s)</string>
+    <string name="text_open_source_licenses">تراخيص المصادر المفتوحة</string>
+    <string name="text_open_source_licenses_summary">المكتبات التي بُني عليها التطبيق، وتراخيصها</string>
+    <string name="text_license_driss">يُوزَّع %1$s بموجب رخصة أباتشي 2.0.</string>
+    <string name="text_ok">موافق</string>
+    <string name="text_close">إغلاق</string>
+    <string name="text_layout_switch">لا يدعم الحاسوب البعيد %1$s.\nالتبديل إلى %2$s؟</string>
+    <string name="text_layout_unsupported">لا يدعم الحاسوب البعيد %1$s.</string>
+    <string name="text_local_network_needed">للوصول إلى الحاسوب البعيد، يلزم الوصول إلى الشبكة المحلية.</string>
+    <string name="text_allow">السماح</string>
+    <string name="text_keyboard_layout">تخطيط لوحة المفاتيح</string>
+    <string name="text_layout_others">غير ذلك…</string>
+    <string name="text_layouts">لوحة المفاتيح</string>
+    <string name="text_my_layouts">تخطيطاتي</string>
+    <string name="text_my_layouts_summary">التخطيطات التي تستخدمها، حسب ترتيب التفضيل. عندما يغيّر الحاسوب البعيد لغة الإدخال، يُقترح على هذا الجهاز أول تخطيط يدعمه.</string>
+    <string name="text_layout_auto_switch">اتّباع الحاسوب البعيد</string>
+    <string name="text_layout_auto_switch_summary">عندما يغيّر الحاسوب البعيد لغة الإدخال، التبديل دون سؤال إلى أول تخطيط من تخطيطاتي يدعمه.</string>
+    <string name="text_move_up">نقل لأعلى</string>
+    <string name="text_move_down">نقل لأسفل</string>
+    <string name="text_remove">إزالة</string>
+    <string name="text_layout_no_map">لم يتمكّن الحاسوب البعيد من تحديد ما تكتبه لوحة مفاتيحه: لغة الإدخال فيه غير معروفة.</string>
+    <string name="text_server_to_front">إظهار الخادم في المقدمة</string>
+    <string name="text_keyboard_load_failed">تعذّر تحميل لوحة المفاتيح: %1$s</string>
+    <string name="text_layout_load_failed">تعذّر تحميل التخطيط: %1$s</string>
+    <string name="text_layout_list_failed">قائمة التخطيطات غير متاحة: %1$s</string>
+    <string name="text_key_without_command">مفتاح بلا أمر: %1$s</string>
+    <string name="text_no_symbols_panel">لا توجد لوحة رموز لهذا التخطيط</string>
+    <string name="text_interface_language">لغة الواجهة</string>
+    <string name="text_language">اللغة</string>
+    <string name="text_appearance">المظهر</string>
+    <string name="text_skin">السمة</string>
+    <string name="text_skin_full_moon">البدر</string>
+    <string name="text_skin_graphite">غرافيت</string>
+    <string name="text_language_device">لغة هذا الجهاز</string>
+    <string name="text_no_remote_computer">لا يوجد حاسوب بعيد</string>
+    <string name="text_no_remote_computer_selected">لم يُختر أي حاسوب بعيد\nالقائمة ⋮ > الحواسيب البعيدة</string>
+    <string name="text_new">جديد</string>
+    <string-array name="connection_action_name">
+        <item>استخدام</item>
+        <item>تعديل</item>
+        <item>حذف</item>
+    </string-array>
+    <string name="text_remote_computer">الحاسوب البعيد</string>
+    <string name="text_name">الاسم:</string>
+    <string name="text_password">كلمة المرور:</string>
+    <string name="text_address">العنوان:</string>
+    <string name="text_port">المنفذ:</string>
+    <string name="text_show_password">إظهار كلمة المرور</string>
+    <string name="text_save">حفظ</string>
+    <string name="text_cancel">إلغاء</string>
+    <string name="text_number_range">رقم من %1$s إلى %2$s.</string>
+    <string name="text_integer_range">عدد صحيح من %1$s إلى %2$s.</string>
+    <string name="text_default_value">القيمة الافتراضية: %1$s.</string>
+    <string name="text_default">الافتراضي</string>
+    <string name="text_keyboard_height">ارتفاع لوحة المفاتيح</string>
+    <string name="text_keyboard_height_summary" formatted="false">نسبة مئوية من ارتفاع الشاشة</string>
+    <string name="text_keyboard_long_press_summary">بالمللي ثانية: قبل أن يعرض المفتاح بدائله</string>
+    <string name="text_new_computer">حاسوب جديد</string>
+</resources>

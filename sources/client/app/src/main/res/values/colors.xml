@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The palettes of the skins (themes.xml). Nothing else uses them: layouts, drawables and
+     code take their colours from the skin, by role (attrs.xml). -->
+<resources>
+    <!-- Neutral, for every skin: the app's icon and the window that opens while it starts. -->
+    <color name="launchBackground">#FF61677A</color>
+
+    <!-- Full Moon -->
+    <color name="fullMoonYellow">#FFA4CB05</color>
+    <color name="fullMoonBlue">#FF010A37</color>
+    <color name="fullMoonGrey">#FFA7ABB1</color>
+
+    <!-- Graphite -->
+    <color name="graphiteSlate">#FF61677A</color>
+    <color name="graphiteGrey">#FF272829</color>
+    <color name="graphiteDark">#FF202122</color>
+    <color name="graphiteLight">#FFDDDDDD</color>
+    <color name="graphiteKey">#FFBEC2C8</color>
+    <color name="graphiteViolet">#FF5D4B75</color>
+    <color name="graphiteLetter">#FF40375A</color>
+    <color name="graphiteOrange">#FF733100</color>
+</resources>

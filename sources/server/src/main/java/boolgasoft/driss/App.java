@@ -1,0 +1,182 @@
+package boolgasoft.driss;
+
+import boolgasoft.driss.protocol.CommandConnection;
+import boolgasoft.driss.protocol.ProgramVersion;
+import boolgasoft.driss.server.ServerConnection;
+import boolgasoft.driss.device.InputSimulator;
+import boolgasoft.driss.tools.LogFile;
+import boolgasoft.driss.tools.SingleInstance;
+import boolgasoft.driss.ui.ServerParams;
+import boolgasoft.driss.ui.AppTrayIcon;
+import boolgasoft.driss.ui.StartupWarning;
+import boolgasoft.driss.ui.Texts;
+
+import java.awt.*;
+import java.io.IOException;
+import java.util.prefs.Preferences;
+
+public class App {
+
+    /**
+     * Version of the server, set by hand: release.build.protocolMin.protocolMax.
+     * Change it when we decide to (see CONTRIBUTING.md, "Changing the version").
+     */
+    public static final ProgramVersion VERSION = new ProgramVersion(BuildVersion.RELEASE, BuildVersion.BUILD,
+            BuildVersion.PROTOCOL_MIN, BuildVersion.PROTOCOL_MAX);
+
+    private static Preferences mPreferences;
+    private static AppTrayIcon mTrayIcon;
+    private static InputSimulator mInpuSimulator;
+
+    private static ServerParams mMenuFrame;
+
+    private static ServerConnection mServerConn;
+
+    private App() {
+        //noop
+    }
+    
+    private static void init() throws AWTException, IOException {
+        System.out.println(getLongName() + " " + VERSION.describe());
+        mPreferences = Preferences.userNodeForPackage(App.class);
+        
+        mInpuSimulator = InputSimulator.create();
+
+        // the look first: the texts given to Swing come after it, and stay
+        boolgasoft.driss.ui.ServerParams.installLook();
+        boolgasoft.driss.ui.Texts.installDefaults();
+        mMenuFrame = new ServerParams();
+
+        try {
+            mTrayIcon = new AppTrayIcon();
+        } catch (Exception e) {
+            mTrayIcon = null;
+            mMenuFrame.setVisible(false);
+        }
+
+        try {
+            mServerConn = new ServerConnection(App.getPreferences().getInt("port"
+                    , CommandConnection.DEFAULT_PORT));
+            mServerConn.startAsync();
+        } catch (IOException e) {
+            e.printStackTrace();
+            // the window says it too, but it may not be opened: no silent server
+            StartupWarning.show(Texts.format("server.portFailed", mServerConn.getListeningPort()));
+        }
+    }
+    
+    public static String getName() {
+        return "D.R.I.S.S.";
+    }
+    
+    /** What the name stands for. */
+    public static String getFullName() {
+        return "Droid Remote Input Simulator System";
+    }
+
+    public static String getLongName() {
+        return "D.R.I.S.S. Server";
+    }
+
+    /** Shows the window, its state read again. From any thread: the phone asks from its own. */
+    public static void showMenu() {
+        if (!javax.swing.SwingUtilities.isEventDispatchThread()) {
+            javax.swing.SwingUtilities.invokeLater(App::showMenu);
+            return;
+        }
+        mMenuFrame.refresh();
+        mMenuFrame.setState(Frame.NORMAL);
+        mMenuFrame.setVisible(true);
+        mMenuFrame.toFront();
+        mMenuFrame.requestFocus();
+    }
+
+    public static void hideMenu() {
+        mMenuFrame.setVisible(false);
+    }
+    
+    public static boolean isMenuVisible() {
+        return mMenuFrame.isVisible();
+    }
+
+    public static Preferences getPreferences() {
+        return mPreferences;
+    }
+
+    public static void notifyProtocolProblem() {
+        if (mTrayIcon != null) {
+            mTrayIcon.notifyProtocolProblem();
+        }
+    }
+
+    public static void notifyConnection(CommandConnection connectionCommand) {
+        if (mTrayIcon != null) {
+            mTrayIcon.notifyConnection(connectionCommand);
+        }
+    }
+
+    public static InputSimulator getInputSimulator() {
+        return mInpuSimulator;
+    }
+
+    public static ServerConnection getServerConn() {
+        return mServerConn;
+    }
+
+    public static void exit() {
+        // whatever fails while closing, the process ends: a server without window nor
+        // icon, still running, could not be quit any more
+        try {
+            if (mTrayIcon != null) {
+                mTrayIcon.close();
+                mTrayIcon = null;
+            }
+
+            if (mServerConn != null) {
+                mServerConn.close();
+                mServerConn = null;
+            }
+        } catch (RuntimeException e) {
+            e.printStackTrace();
+        } finally {
+            System.exit(0);
+        }
+    }
+
+    public static void main(String[] args) {
+        // macOS: a background server, in the menu bar only, as in the notification area of
+        // the other systems; without this, the Dock shows Java's generic icon, which does
+        // nothing. Read when AWT starts: set before anything touches it.
+        if (System.getProperty("os.name", "").startsWith("Mac")) {
+            System.setProperty("apple.awt.UIElement", "true");
+        }
+        // one server per user, checked before the log and the input device are touched: a
+        // second one says so and stops (autostart, then a launch by hand); after 10 s
+        // without a click too, in case nobody is there to read it
+        if (!SingleInstance.acquire()) {
+            ServerParams.installLook();
+            Texts.installDefaults();
+            StartupWarning.show(Texts.get("server.alreadyRunning"), 10_000);
+            System.exit(0);
+        }
+
+        // first: nothing printed at startup is lost
+        LogFile.install();
+
+        try {
+            App.init();
+        } catch (Exception e) {
+            e.printStackTrace();
+            System.exit(0);
+        }
+        
+        //System.out.println(System.getenv("APPDATA"));
+        
+        
+        //System.out.println("App path = " + App.getPath());
+        //System.getProperties().list(System.out);
+        
+        
+        
+    }
+}

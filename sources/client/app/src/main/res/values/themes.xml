@@ -1,0 +1,150 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- The theme of every screen; the colours come from the skin laid over it (Skin.*). The
+         values here are the default skin's (graphite), for what shows before the skin is
+         applied. -->
+    <style name="Theme.DRISS" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/graphiteSlate</item>
+        <item name="colorPrimaryDark">@color/graphiteSlate</item>
+        <item name="colorAccent">@color/graphiteViolet</item>
+    </style>
+
+    <!-- The main screen: the window paints the frame's colour itself, rather than the theme's
+         background then the layout's over it (overdraw). Here, before the skin is known, it is
+         what shows while the app starts: a neutral colour, the icon's, that goes with every
+         skin. The skin's .Control style then gives the frame's. -->
+    <style name="Theme.DRISS.Control">
+        <item name="android:windowBackground">@color/launchBackground</item>
+        <item name="colorPrimary">@color/launchBackground</item>
+        <item name="colorPrimaryDark">@color/launchBackground</item>
+        <item name="android:statusBarColor">@color/launchBackground</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">@color/launchBackground</item>
+    </style>
+
+    <!-- Skins: laid over the theme of each screen (DrissActivity), then for the main screen its
+         .Control variant. To add one: a pair of styles here, an entry in Skin.kt. -->
+
+    <!-- Full Moon: yellow-green on night blue, a moon in the night sky. -->
+    <style name="Skin.FullMoon" parent="">
+        <item name="colorPrimary">@color/fullMoonYellow</item>
+        <item name="colorPrimaryDark">@color/fullMoonYellow</item>
+        <item name="colorAccent">@color/fullMoonBlue</item>
+
+        <item name="drissFrame">@color/fullMoonBlue</item>
+        <item name="drissTouchpad">@color/fullMoonYellow</item>
+        <item name="drissTouchpadMark">@color/fullMoonBlue</item>
+        <item name="drissKeyboardBackground">@color/fullMoonBlue</item>
+        <item name="drissMouseButton">@color/fullMoonYellow</item>
+        <item name="drissPressed">#FFDCEB7A</item>
+        <item name="drissPressedContent">@color/fullMoonBlue</item>
+        <item name="drissLocked">#FFE07800</item>
+        <item name="drissLockedContent">@color/fullMoonBlue</item>
+        <item name="drissLetter">@color/fullMoonGrey</item>
+        <item name="drissLetterContent">@color/fullMoonBlue</item>
+        <item name="drissLetterPressed">#FFDCEB7A</item>
+        <item name="drissLetterPressedContent">@color/fullMoonBlue</item>
+        <item name="drissLetterHint">#FF3D4466</item>
+        <item name="drissFunction">@color/fullMoonYellow</item>
+        <item name="drissFunctionContent">@color/fullMoonBlue</item>
+        <item name="drissFunctionPressed">#FFDCEB7A</item>
+        <item name="drissFunctionPressedContent">@color/fullMoonBlue</item>
+        <item name="drissFunctionHint">#FF3D4466</item>
+        <item name="drissFunctionArmed">#FFDCEB7A</item>
+        <item name="drissFunctionArmedContent">@color/fullMoonBlue</item>
+        <item name="drissFunctionLocked">#FFE07800</item>
+        <item name="drissFunctionLockedContent">@color/fullMoonBlue</item>
+        <item name="drissFunctionLongPressed">#FFE07800</item>
+        <item name="drissFunctionLongPressedContent">@color/fullMoonBlue</item>
+        <item name="drissPopup">@color/fullMoonBlue</item>
+        <item name="drissPopupBorder">#FFE07800</item>
+        <item name="drissPopupKey">@color/fullMoonGrey</item>
+        <item name="drissPopupKeyContent">@color/fullMoonBlue</item>
+        <item name="drissPopupPressed">#FFDCEB7A</item>
+        <item name="drissPopupPressedContent">@color/fullMoonBlue</item>
+        <item name="drissBanner">@color/fullMoonYellow</item>
+        <item name="drissBannerContent">@color/fullMoonBlue</item>
+    </style>
+
+    <!-- The main screen in Full Moon: its bars in the frame's blue, not the other screens'
+         yellow. -->
+    <style name="Skin.FullMoon.Control" parent="">
+        <item name="android:windowBackground">@color/fullMoonBlue</item>
+        <item name="colorPrimary">@color/fullMoonBlue</item>
+        <item name="colorPrimaryDark">@color/fullMoonBlue</item>
+        <item name="android:statusBarColor">@color/fullMoonBlue</item>
+        <item name="android:navigationBarColor">@color/fullMoonBlue</item>
+    </style>
+
+    <!-- Graphite (default): on a slate frame, dark greys for the touchpad, the mouse buttons and
+         the function keys, dark violet letters; violet when pressed or armed, orange when locked
+         or long pressed. -->
+    <style name="Skin.Graphite" parent="">
+        <item name="colorPrimary">@color/graphiteSlate</item>
+        <item name="colorPrimaryDark">@color/graphiteSlate</item>
+        <item name="colorAccent">@color/graphiteViolet</item>
+
+        <item name="drissFrame">@color/graphiteSlate</item>
+        <item name="drissTouchpad">@color/graphiteGrey</item>
+        <item name="drissTouchpadMark">@color/graphiteDark</item>
+        <item name="drissKeyboardBackground">@color/graphiteSlate</item>
+        <item name="drissMouseButton">@color/graphiteDark</item>
+        <item name="drissPressed">@color/graphiteViolet</item>
+        <item name="drissPressedContent">@color/graphiteLight</item>
+        <item name="drissLocked">@color/graphiteOrange</item>
+        <item name="drissLockedContent">#FFFFFFFF</item>
+        <item name="drissLetter">@color/graphiteLetter</item>
+        <item name="drissLetterContent">@color/graphiteKey</item>
+        <item name="drissLetterPressed">@color/graphiteViolet</item>
+        <item name="drissLetterPressedContent">@color/graphiteLight</item>
+        <item name="drissLetterHint">#FFB0B0B8</item>
+        <item name="drissFunction">@color/graphiteGrey</item>
+        <item name="drissFunctionContent">@color/graphiteKey</item>
+        <item name="drissFunctionPressed">@color/graphiteViolet</item>
+        <item name="drissFunctionPressedContent">@color/graphiteLight</item>
+        <item name="drissFunctionHint">#FF888888</item>
+        <item name="drissFunctionArmed">@color/graphiteViolet</item>
+        <item name="drissFunctionArmedContent">@color/graphiteLight</item>
+        <item name="drissFunctionLocked">@color/graphiteOrange</item>
+        <item name="drissFunctionLockedContent">#FFFFFFFF</item>
+        <item name="drissFunctionLongPressed">@color/graphiteOrange</item>
+        <item name="drissFunctionLongPressedContent">#FFFFFFFF</item>
+        <item name="drissPopup">@color/graphiteSlate</item>
+        <item name="drissPopupBorder">@color/graphiteOrange</item>
+        <item name="drissPopupKey">@color/graphiteLetter</item>
+        <item name="drissPopupKeyContent">@color/graphiteKey</item>
+        <item name="drissPopupPressed">@color/graphiteViolet</item>
+        <item name="drissPopupPressedContent">@color/graphiteLight</item>
+        <item name="drissBanner">@color/graphiteOrange</item>
+        <item name="drissBannerContent">@color/graphiteLight</item>
+    </style>
+
+    <!-- The main screen in graphite: its bars in the frame's slate. -->
+    <style name="Skin.Graphite.Control" parent="">
+        <item name="android:windowBackground">@color/graphiteSlate</item>
+        <item name="colorPrimaryDark">@color/graphiteSlate</item>
+        <item name="android:statusBarColor">@color/graphiteSlate</item>
+        <item name="android:navigationBarColor">@color/graphiteSlate</item>
+    </style>
+
+    <style name="MouseButtonLeft">
+        <item name="android:background">@drawable/mousebutton_left_background</item>
+        <item name="android:layout_margin">@dimen/driss_half_gap</item>
+        <item name="android:clickable">true</item>
+        <item name="android:checkable">true</item>
+    </style>
+
+    <style name="MouseButtonRight">
+        <item name="android:background">@drawable/mousebutton_right_background</item>
+        <item name="android:layout_margin">@dimen/driss_half_gap</item>
+        <item name="android:clickable">true</item>
+        <item name="android:checkable">false</item>
+    </style>
+
+    <style name="MouseButtonMiddle">
+        <item name="android:background">@drawable/mousebutton_middle_background</item>
+        <item name="android:layout_margin">@dimen/driss_half_gap</item>
+        <item name="android:clickable">true</item>
+        <item name="android:checkable">false</item>
+    </style>
+</resources>

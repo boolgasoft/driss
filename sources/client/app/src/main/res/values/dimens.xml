@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The main screen's gap: between the screen's edges and the touchpad, the mouse buttons
+         and the keyboard, and between them. The popup of variants' border has its width. -->
+    <dimen name="driss_gap">4dp</dimen>
+    <!-- Half a gap, around each of two neighbours (the mouse buttons and their row): together,
+         one gap. -->
+    <dimen name="driss_half_gap">2dp</dimen>
+</resources>

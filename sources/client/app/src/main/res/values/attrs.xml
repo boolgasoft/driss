@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The colours of a skin, by role. Each skin (themes.xml) gives them all; layouts, drawables
+     and code read them from the theme (?attr/...), never a colour directly. -->
+<resources>
+    <!-- Main screen: around the touchpad, the mouse buttons and the keyboard. -->
+    <attr name="drissFrame" format="color" />
+    <attr name="drissTouchpad" format="color" />
+    <!-- Drawn on the touchpad: the logo, the line and the text of the wheel area. -->
+    <attr name="drissTouchpadMark" format="color" />
+    <!-- Behind the keys, between them. -->
+    <attr name="drissKeyboardBackground" format="color" />
+    <attr name="drissMouseButton" format="color" />
+
+    <!-- A mouse button pressed, and held for drag and drop (with its padlock). -->
+    <attr name="drissPressed" format="color" />
+    <attr name="drissPressedContent" format="color" />
+    <attr name="drissLocked" format="color" />
+    <attr name="drissLockedContent" format="color" />
+
+    <!-- The keyboard (Funcboard): one role per option, free in each skin. -->
+    <!-- The keys that type a character; the hint is their top right sign. -->
+    <attr name="drissLetter" format="color" />
+    <attr name="drissLetterContent" format="color" />
+    <attr name="drissLetterPressed" format="color" />
+    <attr name="drissLetterPressedContent" format="color" />
+    <attr name="drissLetterHint" format="color" />
+    <!-- The keys that do something (Shift, Ctrl, arrows...), and every key of a panel; the hint
+         is their top left sign. Armed: a modifier for the next key. Locked: Caps Lock, page
+         2/2. Long pressed: a long press that did something, while the finger stays. -->
+    <attr name="drissFunction" format="color" />
+    <attr name="drissFunctionContent" format="color" />
+    <attr name="drissFunctionPressed" format="color" />
+    <attr name="drissFunctionPressedContent" format="color" />
+    <attr name="drissFunctionHint" format="color" />
+    <attr name="drissFunctionArmed" format="color" />
+    <attr name="drissFunctionArmedContent" format="color" />
+    <attr name="drissFunctionLocked" format="color" />
+    <attr name="drissFunctionLockedContent" format="color" />
+    <attr name="drissFunctionLongPressed" format="color" />
+    <attr name="drissFunctionLongPressedContent" format="color" />
+    <!-- The popup of variants: its background, its border (driss_gap wide), each variant (a
+         key), the one under the finger. -->
+    <attr name="drissPopup" format="color" />
+    <attr name="drissPopupBorder" format="color" />
+    <attr name="drissPopupKey" format="color" />
+    <attr name="drissPopupKeyContent" format="color" />
+    <attr name="drissPopupPressed" format="color" />
+    <attr name="drissPopupPressedContent" format="color" />
+
+    <!-- The banners above the touchpad (layout changed, local network refused). -->
+    <attr name="drissBanner" format="color" />
+    <attr name="drissBannerContent" format="color" />
+</resources>

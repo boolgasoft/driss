@@ -1,0 +1,32 @@
+# Builds and checks the repository at each push to main and each pull request: compilation,
+# JVM tests, lint, the debug APK (buildAll, as asked of contributors in CONTRIBUTING.md).
+# No secret: releases are built and signed by hand.
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The workflow only reads the repository.
+permissions:
+  contents: read
+
+# A new push cancels the run still in progress for the same branch.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Gradle runs on a JDK 21 (gradle/gradle-daemon-jvm.properties).
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      # The Gradle cache between runs, and a check that gradle-wrapper.jar is genuine.
+      - uses: gradle/actions/setup-gradle@v6
+      - run: ./gradlew buildAll

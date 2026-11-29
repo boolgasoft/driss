@@ -1,0 +1,100 @@
+<resources>
+    <!-- Every interface text is here, in English; values-fr/ and values-ar/
+        translate it (Arabic: to be reviewed by a native speaker). A new text arrives in
+        the three languages. French is the reference: written first, English and Arabic
+        come from it. Version and protocol
+        numbers are passed as text (%s), not %d: in Arabic, %d would give Eastern Arabic
+        digits, and they must be compared with the server's log. -->
+    <string name="app_name" translatable="false">D.R.I.S.S.</string>
+    <string name="app_sub_name" translatable="false">Droid Remote Input Simulator System</string>
+    <string name="txt_mouse_wheel_area">Mouse Wheel Area</string>
+    <string name="text_settings">Settings</string>
+    <string name="text_remote_computers">Remote computers</string>
+    <string name="text_pointer_and_wheel">Pointer and wheel</string>
+    <string name="text_pointer_speed">Pointer speed</string>
+    <string name="text_pointer_speed_summary">Higher is faster</string>
+    <string name="text_wheel_area_width">Wheel width</string>
+    <string name="text_wheel_step">Wheel notch travel</string>
+    <string name="text_wheel_step_summary">In pixels: how far the finger travels for one notch</string>
+    <string name="text_wheel_acceleration">Wheel acceleration</string>
+    <string name="text_dblclick_delay">Double click delay</string>
+    <string name="text_long_press_delay">Long press delay</string>
+    <string name="text_click_tolerance">Click tolerance</string>
+    <string name="text_click_tolerance_summary">In pixels: a finger that moves less during a press still makes a click</string>
+    <string name="text_options">Options</string>
+    <string name="text_keyboard_vibration">Keyboard vibration</string>
+    <string name="text_touchpad_vibration">Touchpad vibration</string>
+    <string name="text_debug">Debug</string>
+    <string name="text_show_when_locked">On the lock screen</string>
+    <string name="text_show_when_locked_summary">If DRISS is open when the screen locks, it comes back on wake without unlocking. Anyone holding this device can then control the remote computer.</string>
+    <string name="text_connection_established">Connection established</string>
+    <string name="text_connection_closed">Connection closed</string>
+    <string name="text_connection_refused">Connection refused</string>
+    <string name="text_wrong_password">Wrong password</string>
+    <string name="text_connected_server">Connected\nServer %1$s (%2$s)</string>
+    <string name="text_server_too_old">The server is too old\nServer %1$s: protocols %2$s to %3$s\nThis app %4$s: protocols %5$s to %6$s\nUpdate the server on the remote computer</string>
+    <string name="text_app_too_old">This app is too old\nServer %1$s: protocols %2$s to %3$s\nThis app %4$s: protocols %5$s to %6$s\nUpdate the app</string>
+    <string name="text_about">About</string>
+    <string name="text_version">Version</string>
+    <string name="text_version_summary">%1$s (protocol %2$s, compatible %3$s to %4$s)</string>
+    <string name="text_open_source_licenses">Open source licenses</string>
+    <string name="text_open_source_licenses_summary">The libraries the app is built on, and their licenses</string>
+    <string name="text_license_driss">%1$s is distributed under the Apache License 2.0.</string>
+    <string name="text_ok">OK</string>
+    <string name="text_close">Close</string>
+    <string name="text_close_symbol" translatable="false">✕</string>
+    <string name="text_layout_switch">The remote computer cannot handle %1$s.\nSwitch to %2$s?</string>
+    <string name="text_layout_unsupported">The remote computer cannot handle %1$s.</string>
+    <!-- Android 17 and later: the local network is a permission -->
+    <string name="text_local_network_needed">To reach the remote computer, access to the local network is needed.</string>
+    <string name="text_allow">Allow</string>
+    <string name="text_keyboard_layout">Keyboard layout</string>
+    <string name="text_layout_others">Others…</string>
+    <string name="text_layouts">Keyboard</string>
+    <string name="text_my_layouts">My layouts</string>
+    <string name="text_my_layouts_summary">The layouts you use, in order of preference. When the remote computer changes input language, the first one it can handle is offered on this device.</string>
+    <string name="text_layout_auto_switch">Follow the remote computer</string>
+    <string name="text_layout_auto_switch_summary">When the remote computer changes input language, switch to the first of my layouts it can handle, without asking.</string>
+    <string name="text_move_up">Move up</string>
+    <string name="text_move_down">Move down</string>
+    <string name="text_remove">Remove</string>
+    <string name="text_layout_no_map">The remote computer could not tell what its keyboard types: its input language is not recognized.</string>
+    <string name="text_server_to_front">Bring server to front</string>
+    <string name="text_keyboard_load_failed">The keyboard could not be loaded: %1$s</string>
+    <string name="text_layout_load_failed">The layout could not be loaded: %1$s</string>
+    <string name="text_layout_list_failed">The layout list is not available: %1$s</string>
+    <string name="text_key_without_command">Key with no command: %1$s</string>
+    <string name="text_no_symbols_panel">No symbols panel for this layout</string>
+    <string name="text_interface_language">Interface language</string>
+    <string name="text_language">Language</string>
+    <string name="text_appearance">Appearance</string>
+    <string name="text_skin">Theme</string>
+    <string name="text_skin_full_moon">Full Moon</string>
+    <string name="text_skin_graphite">Graphite</string>
+    <string name="text_language_device">This device\'s language</string>
+    <string name="text_no_remote_computer">No remote computer</string>
+    <string name="text_no_remote_computer_selected">No remote computer selected\nMenu ⋮ > Remote computers</string>
+    <string name="text_new">New</string>
+    <string-array name="connection_action_name">
+        <item>Use</item>
+        <item>Edit</item>
+        <item>Remove</item>
+    </string-array>
+    <string name="text_remote_computer">Remote computer</string>
+    <string name="text_name">Name:</string>
+    <string name="text_password">Password:</string>
+    <string name="text_address">Address:</string>
+    <string name="text_port">Port:</string>
+    <string name="text_show_password">Show password</string>
+    <string name="text_save">Save</string>
+    <string name="text_cancel">Cancel</string>
+    <string name="text_number_range">A number from %1$s to %2$s.</string>
+    <string name="text_integer_range">A whole number from %1$s to %2$s.</string>
+    <string name="text_default_value">Default: %1$s.</string>
+    <string name="text_default">Default</string>
+    <string name="text_keyboard_height">Keyboard height</string>
+    <string name="text_keyboard_height_summary" formatted="false">In % of the screen height</string>
+    <string name="text_keyboard_long_press_summary">In ms: before a key shows its variants</string>
+    <string name="text_new_computer">New computer</string>
+    <string name="text_hint_host" translatable="false">192.168.x.x</string>
+</resources>

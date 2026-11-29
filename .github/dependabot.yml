@@ -1,0 +1,8 @@
+# Keeps the actions of the workflows up to date, by pull requests. The Gradle dependencies are
+# updated by hand: the Android Gradle Plugin must stay within what Android Studio accepts.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

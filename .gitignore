@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+# Android Studio's settings: local to each machine
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+
+# Signing keys: never versioned
+*.p12
+*.jks
+*.keystore
+
+# Python (the layout and screenshot tools)
+__pycache__/
+*.pyc

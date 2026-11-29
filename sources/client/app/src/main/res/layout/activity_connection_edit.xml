@@ -1,0 +1,43 @@
+<merge
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent">
+	<Button
+		android:id="@+id/save"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/text_save" />
+	<TableRow>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/text_name" />
+		<androidx.appcompat.widget.AppCompatEditText
+			android:id="@+id/name"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:textAlignment="viewStart"
+			android:hint="@string/text_new_computer" />
+	</TableRow>
+	<TableRow>
+		<androidx.appcompat.widget.AppCompatTextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/text_password" />
+		<androidx.appcompat.widget.AppCompatEditText
+			android:id="@+id/password"
+			android:inputType="textPassword"
+			android:textAlignment="viewStart"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content" />
+	</TableRow>
+	<TableRow>
+		<!-- Masked, with a way to check what was typed. -->
+		<CheckBox
+			android:id="@+id/showPassword"
+			android:layout_column="1"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/text_show_password" />
+	</TableRow>
+</merge>

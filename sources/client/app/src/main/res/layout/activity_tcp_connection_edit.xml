@@ -1,0 +1,37 @@
+<TableLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:paddingStart="8dp"
+	android:paddingEnd="8dp"
+	android:shrinkColumns="1"
+	android:stretchColumns="1">
+	<include
+		layout="@layout/activity_connection_edit" />
+	<TableRow>
+		<androidx.appcompat.widget.AppCompatTextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/text_address" />
+		<androidx.appcompat.widget.AppCompatEditText
+			android:id="@+id/host"
+			android:textDirection="ltr"
+			android:textAlignment="viewStart"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:hint="@string/text_hint_host" />
+	</TableRow>
+	<TableRow>
+		<androidx.appcompat.widget.AppCompatTextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/text_port" />
+		<androidx.appcompat.widget.AppCompatEditText
+			android:id="@+id/port"
+			android:inputType="number"
+			android:textDirection="ltr"
+			android:textAlignment="viewStart"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content" />
+	</TableRow>
+</TableLayout>
