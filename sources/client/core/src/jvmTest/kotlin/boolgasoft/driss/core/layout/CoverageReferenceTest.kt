@@ -31,8 +31,9 @@ class CoverageReferenceTest {
         write(lText)
         File("build").mkdirs()
         File("build/coverage-reference.txt").writeText(lText.toString(), Charsets.UTF_8)
+        // a clone on Windows (core.autocrlf=true, Git's default there) has the file in CRLF
         val lExpected = javaClass.getResourceAsStream("/coverage-reference.txt")!!
-            .readBytes().toString(Charsets.UTF_8)
+            .readBytes().toString(Charsets.UTF_8).replace("\r\n", "\n")
         assertEquals(lExpected, lText.toString())
     }
 
