@@ -34,7 +34,7 @@ while.
 ## Changing the version
 
 The version, displayed and exchanged at connection, is **`release.build.protocolMin.protocolMax`**
-(`2.1.6.6`). A release is tagged and published as `v<release>.<build>` (`v2.1`).
+(`2.1.6.6`). A release is tagged and published as `<release>.<build>`, without a "v" (`2.1`).
 
 It is set in **one place**, `gradle.properties` at the root (`driss.release`, `driss.build`,
 `driss.protocolMin`, `driss.protocolMax`), read by the app (through its build) and the server
