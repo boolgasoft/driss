@@ -10,15 +10,16 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        // Funcboard, the keyboard, built by JitPack from the tags of github.com/boolgasoft/funcboard
+        // Funcboard, the keyboard, built by JitPack from the tags of
+        // github.com/boolgasoft/funcboard-android-keyboard-library
         maven("https://jitpack.io") {
-            content { includeGroup("com.github.boolgasoft.funcboard") }
+            content { includeGroup("com.github.boolgasoft.funcboard-android-keyboard-library") }
         }
         // -Pfuncboard.mavenLocal=true: Funcboard as published on this computer
         // (publishToMavenLocal in funcboard/), to check the published form before JitPack has it
         if (providers.gradleProperty("funcboard.mavenLocal").orNull == "true") {
             mavenLocal {
-                content { includeGroup("com.github.boolgasoft.funcboard") }
+                content { includeGroup("com.github.boolgasoft.funcboard-android-keyboard-library") }
             }
         }
     }
@@ -41,11 +42,12 @@ project(":app").projectDir = file("sources/client/app")
 include(":server")
 project(":server").projectDir = file("sources/server")
 
-// The keyboard, Funcboard, is a library of its own (github.com/boolgasoft/funcboard): DRISS
-// depends on its published version. With its sources in a folder named funcboard next to this
-// one, Gradle builds them instead (included build): a change to the keyboard is seen at once,
-// nothing to publish. -Pfuncboard.published=true ignores that folder, to build DRISS as a
-// contributor who cloned it alone would.
+// The keyboard, Funcboard, is a library of its own
+// (github.com/boolgasoft/funcboard-android-keyboard-library): DRISS depends on its published
+// version. With its sources in a folder named funcboard next to this one, Gradle builds them
+// instead (included build): a change to the keyboard is seen at once, nothing to publish.
+// -Pfuncboard.published=true ignores that folder, to build DRISS as a contributor who cloned it
+// alone would.
 val funcboardSources = file("../funcboard")
 if (funcboardSources.isDirectory && providers.gradleProperty("funcboard.published").orNull != "true") {
     includeBuild(funcboardSources)

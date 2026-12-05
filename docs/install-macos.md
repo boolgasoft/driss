@@ -17,7 +17,7 @@ example [Eclipse Temurin](https://adoptium.net/) (the `.pkg` installer, JRE or J
 ## 2. The server
 
 Download `driss-server-<version>.zip` from the
-[Releases](https://github.com/boolgasoft/driss/releases) page (the app on the phone must come
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page (the app on the phone must come
 from the same release), then unpack it (a double click on the zip in the Finder) and move the
 folder where you like, for example into your home folder, renamed `driss`.
 

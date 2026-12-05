@@ -6,7 +6,7 @@
 
 *Droid Remote Input Simulator System*
 
-[![Build](https://github.com/boolgasoft/driss/actions/workflows/build.yml/badge.svg)](https://github.com/boolgasoft/driss/actions/workflows/build.yml)
+[![Build](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/actions/workflows/build.yml/badge.svg)](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/actions/workflows/build.yml)
 
 Your Android phone as the keyboard and mouse of your computer, over Wi-Fi. A real desktop
 keyboard (Ctrl, Alt, the F keys, the arrows, Esc) and a touchpad, in the scripts of the world.
@@ -80,7 +80,7 @@ English (US, UK, India, and Shavian), Bengali, Hindi, Nepali, Serbian, Turkish�
 ## Getting started
 
 Download the server and the app **from the same release**, on the
-[Releases](https://github.com/boolgasoft/driss/releases) page, then:
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page, then:
 
 1. install the server on the computer: [Windows](docs/install-windows.md) ·
    [Linux](docs/install-linux.md) · [macOS](docs/install-macos.md);
@@ -124,7 +124,7 @@ One Gradle build for everything; see [`BUILD.md`](BUILD.md).
 
 The keyboard of the app is a library of its own, which knows nothing of DRISS: a desktop keyboard
 to put in your own Android application. See
-[github.com/boolgasoft/funcboard](https://github.com/boolgasoft/funcboard).
+[github.com/boolgasoft/funcboard-android-keyboard-library](https://github.com/boolgasoft/funcboard-android-keyboard-library).
 
 ## License
 

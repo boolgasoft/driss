@@ -21,7 +21,7 @@ sudo apt install default-jre
 ## 2. The server
 
 Download `driss-server-<version>.zip` from the
-[Releases](https://github.com/boolgasoft/driss/releases) page (the app on the phone must come
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page (the app on the phone must come
 from the same release), then unpack it where you like, for example in your home folder:
 
 ```bash

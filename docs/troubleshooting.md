@@ -93,6 +93,6 @@ the other hand, takes what DRISS types; the layout is then the remote computer's
 
 ## Still stuck
 
-Open an [issue](https://github.com/boolgasoft/driss/issues) with: the versions (the app: Settings >
+Open an [issue](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/issues) with: the versions (the app: Settings >
 About; the server: its window), the computer's system and desktop, the phone and its Android
 version, what you did, what happened, and the server's log (Log > File > Copy all).

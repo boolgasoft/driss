@@ -10,7 +10,7 @@ while.
   so that we agree on it before you spend time on the code.
 - **A security problem**: not in a public issue, see [`SECURITY.md`](SECURITY.md).
 - **The keyboard** (keys, layouts, the popup of variants) is Funcboard, a repository of its own:
-  [boolgasoft/funcboard](https://github.com/boolgasoft/funcboard).
+  [boolgasoft/funcboard-android-keyboard-library](https://github.com/boolgasoft/funcboard-android-keyboard-library).
 
 ## Before a pull request
 

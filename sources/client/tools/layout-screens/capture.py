@@ -31,7 +31,8 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CLIENT = os.path.normpath(os.path.join(HERE, "..", ".."))
-# The layouts are Funcboard's (github.com/boolgasoft/funcboard), cloned next to this repository.
+# The layouts are Funcboard's (github.com/boolgasoft/funcboard-android-keyboard-library),
+# cloned next to this repository in a folder named funcboard.
 LAYOUTS = os.path.normpath(os.path.join(CLIENT, "..", "..", "..", "funcboard", "sources",
                                         "funcboard-compose", "src", "commonMain",
                                         "composeResources", "files", "layouts"))

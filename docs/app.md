@@ -8,7 +8,7 @@ GrapheneOS…).
 ## Install it
 
 Download `driss-<version>.apk` from the
-[Releases](https://github.com/boolgasoft/driss/releases) page, **from the same release as the
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page, **from the same release as the
 server**, and open it on the phone.
 
 - Android asks to allow the app you downloaded it with (the browser, the file manager) to
@@ -16,7 +16,7 @@ server**, and open it on the phone.
 - Google Play Protect may warn about an app it does not know: *More details > Install anyway*.
 
 To update, install the new APK over the old one: the remote computers and the settings are
-kept. To be told when a new release is out, add `https://github.com/boolgasoft/driss` to
+kept. To be told when a new release is out, add `https://github.com/boolgasoft/driss-remote-control-keyboard-mouse` to
 [Obtainium](https://github.com/ImranR98/Obtainium), a free app that follows the releases of
 a GitHub repository and installs their APK. Update the server too: the app and the server
 come from the same release.

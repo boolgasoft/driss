@@ -95,7 +95,7 @@ public class InputSimulator {
                             + " echo 'KERNEL==\"uinput\", GROUP=\"uinput\", MODE=\"0660\","
                             + " OPTIONS+=\"static_node=uinput\"' | sudo tee /etc/udev/rules.d/99-uinput.rules"
                             + " && sudo groupadd -f uinput && sudo usermod -aG uinput \"$USER\""
-                            + " (see https://github.com/boolgasoft/driss/blob/main/docs/install-linux.md)");
+                            + " (see https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/blob/main/docs/install-linux.md)");
                 } catch (Throwable e) {
                     mInputSimulator.mUInputRobot = null;
                     reportJnaMissing(e);

@@ -133,7 +133,7 @@ final class MacEvents {
                 System.out.println("macOS: the Accessibility permission is missing, keys and mouse will"
                         + " do nothing -- System Settings > Privacy & Security > Accessibility: allow"
                         + " java (or the terminal it was started from), then restart the server"
-                        + " (see https://github.com/boolgasoft/driss/blob/main/docs/install-macos.md)");
+                        + " (see https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/blob/main/docs/install-macos.md)");
             }
         } catch (Throwable e) {
             System.out.println("macOS: the Accessibility permission could not be checked: " + e);

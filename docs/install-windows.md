@@ -29,7 +29,7 @@ If there is none, install a recent Java, for example [Eclipse Temurin](https://a
 ## 2. The server
 
 Download `driss-server-<version>.zip` from the
-[Releases](https://github.com/boolgasoft/driss/releases) page (the app on the phone must come
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page (the app on the phone must come
 from the same release), extract it (right click > Extract all), then move the folder that holds
 `driss.jar` into `C:\Program Files`, named `DRISS`: `C:\Program Files\DRISS\driss.jar`.
 Windows asks for an administrator's confirmation, once.

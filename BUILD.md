@@ -181,15 +181,23 @@ the same.
 ## Funcboard
 
 The keyboard, Funcboard, is a repository of its own
-([boolgasoft/funcboard](https://github.com/boolgasoft/funcboard)). DRISS depends on its
-**published version**, built by JitPack. With its sources cloned **next to** this repository, in
-a folder named `funcboard`, Gradle builds them instead (*included build*): a change to the
-keyboard shows at once in DRISS, nothing to publish, and Android Studio shows both in the same
-window.
+([boolgasoft/funcboard-android-keyboard-library](https://github.com/boolgasoft/funcboard-android-keyboard-library)).
+DRISS depends on its **published version**, built by JitPack. With its sources cloned **next
+to** this repository, in a folder named `funcboard`, Gradle builds them instead (*included
+build*): a change to the keyboard shows at once in DRISS, nothing to publish, and Android
+Studio shows both in the same window.
 
 ```
 driss/        ← this repository
-funcboard/    ← optional: github.com/boolgasoft/funcboard
+funcboard/    ← optional: github.com/boolgasoft/funcboard-android-keyboard-library
+```
+
+The folder must be named `funcboard`: give the name to `git clone`, which would otherwise use
+the repository's. The name of DRISS's own folder does not matter.
+
+```
+git clone https://github.com/boolgasoft/driss-remote-control-keyboard-mouse driss
+git clone https://github.com/boolgasoft/funcboard-android-keyboard-library funcboard
 ```
 
 Two options build as someone who cloned DRISS alone:

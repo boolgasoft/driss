@@ -11,7 +11,7 @@ runs on the computer, the **app** on the phone.
 3. **Change the password**: [Security](security.md).
 
 Take the server and the app **from the same release**, on the
-[Releases](https://github.com/boolgasoft/driss/releases) page.
+[Releases](https://github.com/boolgasoft/driss-remote-control-keyboard-mouse/releases) page.
 
 ## Using DRISS
 
